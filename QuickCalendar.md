@@ -1,1 +1,3 @@
 # Quick Calendar
+
+## Usage Guide
